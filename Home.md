@@ -11,30 +11,20 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
  </tr>
  <tr> <td>Farhatun Shama</td> <td>Zakaria Hossain</td> </tr>
  <tr> <td>Roll - 1907033</td> <td>Roll - 1907056</td> </tr>
- <tr> <td>Github - <a href="https://github.com/NaimurRahmanRS">Naimur Rahman</a></td> <td>Github - <a href="https://github.com/abusaeed2433">Md Abu Saeed</a></td> </tr>
-<tr> <td>Facebook - <a href="https://web.facebook.com/farhatun.shama.5">Farhatun Shama</a></td> <td>Facebook - <a href="https://www.facebook.com/profile.php?id=100009165637346"></a></td> </tr>
+ <tr> <td>Github - <a href="https://github.com/NaimurRahmanRS">Farhatun Shama</a></td> <td>Github - <a href="https://github.com/ZakariaHossain56">Zakaria Hossain</a></td> </tr>
+<tr> <td>Facebook - <a href="https://web.facebook.com/farhatun.shama.5">Farhatun Shama</a></td> <td>Facebook - <a href="https://www.facebook.com/profile.php?id=100009165637346"></a>Zakaria Hossain</td> </tr>
 
 </table>
 
 ## Features
-### Required Features
 <li>Interactive Application Using Android & Java</li>
-<li>Unified Modeling Language (UML) Diagram</li>
+<li>Object oriented design in Unified Modeling Language (UML) Diagram</li>
 <li>UI Design Mockup</li>
-<li>Collaborative Work Using Git & GitHub</li>
-<li>Documentation Using Javadoc & Hosting Using Github.io</li>
-<li>Documentation & User Guide Using README File & GitHub Wiki</li>
-<li>Unit Tests & Intent Tests</li>
-<li>Continuous Integration Using Travis CI with GitHub</li>
+<li>Collaboration using Git & GitHub</li>
+<li>Documentation using Javadoc</li>
+<li>README file & GitHub Wiki</li>
+<li>Unit tests & Intent tests</li>
 <li>Splash Screen</li>
-
-### Special Features
-<li>Data Filter with Sys Pressure, Dys Pressure & Heart Rate Conditions</li>
-<li>Sorting by Sys Pressure, Dys Pressure & Heart Rate</li>
-<li>Online and Offline Database Implementation</li>
-<li>Login Using Only OTP with No Extra Password Requirement</li>
-<li>Dynamic Motion Splash Screen</li>
-
 
 ## App Screenshots
 <table width="100%" border="1">
