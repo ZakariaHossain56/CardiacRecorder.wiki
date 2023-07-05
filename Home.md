@@ -12,7 +12,7 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
  <tr> <td>Farhatun Shama</td> <td>Zakaria Hossain</td> </tr>
  <tr> <td>Roll - 1907033</td> <td>Roll - 1907056</td> </tr>
  <tr> <td>Github - <a href="https://github.com/NaimurRahmanRS">Farhatun Shama</a></td> <td>Github - <a href="https://github.com/ZakariaHossain56">Zakaria Hossain</a></td> </tr>
-<tr> <td>Facebook - <a href="https://web.facebook.com/farhatun.shama.5">Farhatun Shama</a></td> <td>Facebook - <a href="https://www.facebook.com/profile.php?id=100009165637346"></a>Zakaria Hossain</td> </tr>
+<tr> <td>Facebook - <a href="https://web.facebook.com/farhatun.shama.5">Farhatun Shama</a></td> <td>Facebook - <a href="https://web.facebook.com/profile.php?id=100009165637346">Zakaria Hossain</a></td> </tr>
 
 </table>
 
