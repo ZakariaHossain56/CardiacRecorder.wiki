@@ -1,7 +1,7 @@
 <h1>Welcome to the CardiacRecorder wiki!<h1>
 
 # Cardiac Recorder
-Monitor your blood pressure and heart rate data in a simple, attractive, intuitive mobile app and track this data.
+The CardiacRecorder app is a revolutionary mobile application designed to monitor and track cardiac health in individuals.
 
 ## Author
 <table>
@@ -9,8 +9,8 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
   <td><img src = 'https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Shama.jpeg' width = '550px' height = '600px'> </td>
   <td><img src = 'https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Zakariajpg.jpg' width = '450px' height = '650px'> </td>
  </tr>
- <tr> <td>Naimur Rahman</td> <td>Md Abu Saeed</td> </tr>
- <tr> <td>Roll - 1907031</td> <td>Roll - 1907057</td> </tr>
+ <tr> <td>Farhatun Shama</td> <td>Zakaria Hossain</td> </tr>
+ <tr> <td>Roll - 1907033</td> <td>Roll - 1907056</td> </tr>
  <tr> <td>Github - <a href="https://github.com/NaimurRahmanRS">Naimur Rahman</a></td> <td>Github - <a href="https://github.com/abusaeed2433">Md Abu Saeed</a></td> </tr>
 <tr> <td>Facebook - <a href="https://www.facebook.com/naimur.rahman.rs">Naimur Rahman</a></td> <td>Facebook - <a href="https://www.facebook.com/mdabu.saeed.35912">Md Abu Saeed</a></td> </tr>
 <tr> <td>LinkedIn - <a href="https://www.linkedin.com/in/naimur-rahman-rs/">Naimur Rahman</a></td> <td>LinkedIn - <a href="https://www.linkedin.com/in/md-abu-saeed-728a51206/">Md Abu Saeed</a></td> </tr>
