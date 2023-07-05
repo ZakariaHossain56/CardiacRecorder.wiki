@@ -68,7 +68,7 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
 <img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Add.jpeg" />
 </a>
 </td>
-<td width"16%"></td>
+
 
 
 <td width"16%"></td>
@@ -84,7 +84,7 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
 <img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Details.jpeg" />
 </a>
 </td>
-<td width"16%"></td>
+
 
 </tr>
 
