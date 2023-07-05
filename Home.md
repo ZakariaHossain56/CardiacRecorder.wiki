@@ -36,18 +36,26 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
 </a>
 </td>
 
+</td>
 <td border="1" width="22%">
-<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/2_homepage.jpeg">
-<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/2_homepage.jpeg" />
+<a href="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Register.jpeg">
+<img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Register.jpeg" />
 </a>
 </td>
 
 <td border="1" width="22%">
-<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/3_homepage_with_option.jpeg">
-<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/3_homepage_with_option.jpeg" />
+<a href="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Login.jpeg">
+<img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Login.jpeg" />
+</a>
+</td>
+
+<td border="1" width="22%">
+<a href="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Home.jpeg">
+<img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Home.jpeg" />
 </a>
 </td>
 <td width"16%"></td>
+
 
 </tr>
 
@@ -55,22 +63,25 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
 
 <tr> 
 
+<td border="1" width="22%">
+<a href="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Add.jpeg">
+<img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Add.jpeg" />
+</a>
+</td>
+<td width"16%"></td>
+
+
 <td width"16%"></td>
 <td border="1" width="22%">
-<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/4_add_data.jpeg">
-<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/4_add_data.jpeg" />
+<a href="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Edit.jpeg">
+<img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Edit.jpeg" />
 </a>
 
-</td>
-<td border="1" width="22%">
-<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/5_edit_data.jpeg">
-<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/5_edit_data.jpeg" />
-</a>
-</td>
+
 
 <td border="1" width="22%">
-<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/6_show_data.jpeg">
-<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/6_show_data.jpeg" />
+<a href="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Details.jpeg">
+<img src="https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Details.jpeg" />
 </a>
 </td>
 <td width"16%"></td>
