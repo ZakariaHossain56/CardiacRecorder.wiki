@@ -6,8 +6,8 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 ## Author
 <table>
  <tr>
-  <td><img src = 'https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Shama.jpeg' width = '400px' height = '600px'> </td>
-  <td><img src = 'https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Zakariajpg.jpg' width = '400px' height = '600px'> </td>
+  <td><img src = 'https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Shama.jpeg' width = '450px' height = '800px'> </td>
+  <td><img src = 'https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Zakariajpg.jpg' width = '450px' height = '800px'> </td>
  </tr>
  <tr> <td>Naimur Rahman</td> <td>Md Abu Saeed</td> </tr>
  <tr> <td>Roll - 1907031</td> <td>Roll - 1907057</td> </tr>
