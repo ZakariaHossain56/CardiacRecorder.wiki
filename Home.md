@@ -91,7 +91,7 @@ The CardiacRecorder app is a revolutionary mobile application designed to monito
 
 ## Important Links
 * [Task distribution](https://github.com/users/ZakariaHossain56/projects/1/views/1?layout=board)
-* [JavaDoc](https://abusaeed2433.github.io/CardiacRecorderDoc/index.html)
+* [JavaDoc](https://zakariahossain56.github.io/CardiacRecorder/com/example/cardiacrecorder/package-summary.html)
 * [MockUp](https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/Mockup.png)
 * [UML](https://github.com/ZakariaHossain56/CardiacRecorder/blob/master/Images/UML.png)
 
